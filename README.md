@@ -97,6 +97,14 @@ For general inquiries about KCD Texas, reach out to the organizers:
 
 ---
 
+## Talks Archive
+
+Slides and resources from KCD Texas 2026 sessions are available in the talks repository:
+
+**[github.com/kcdtexas/talks](https://github.com/kcdtexas/talks)**
+
+---
+
 ## About KCD Texas
 
 Kubernetes Community Days (KCD) Texas is a community-driven event focused on cloud-native technologies, with a particular emphasis on Kubernetes and related tools within the CNCF ecosystem. It is where big Texas ideas meet the Kubernetes ecosystem.
