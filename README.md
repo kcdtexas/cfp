@@ -1,23 +1,12 @@
-# KCD Texas 2026 — Call for Speakers
+# KCD Texas 2026 — Call for Speakers (Archive)
 
-> **The Call for Speakers is now closed.** Notifications will be sent on **March 9, 2026** and the full schedule will be announced on **March 31, 2026**.
+> **This event has concluded.** KCD Texas 2026 took place on **Friday, May 15, 2026** at the TCEA Conference Center in Austin, Texas. This repo is preserved as an archive of the Call for Speakers process.
 
-[![KCD Texas 2026](https://img.shields.io/badge/Event-May%2015%2C%202026-blue?style=flat-square)](https://sessionize.com/kcd-texas-2026)
+[![KCD Texas 2026](https://img.shields.io/badge/Event-May%2015%2C%202026-lightgrey?style=flat-square)](https://sessionize.com/kcd-texas-2026)
 [![Location](https://img.shields.io/badge/Location-Austin%2C%20Texas-orange?style=flat-square)](https://maps.app.goo.gl/TCEA)
-[![CFP](https://img.shields.io/badge/CFP-Sessionize-green?style=flat-square)](https://sessionize.com/kcd-texas-2026)
+[![Status](https://img.shields.io/badge/CFP-Closed-red?style=flat-square)](https://sessionize.com/kcd-texas-2026)
 
-**KCD Texas 2026** is a community-driven, CNCF-supported event taking place on **Friday, May 15, 2026** at the **TCEA Conference Center in Austin, Texas**. This repo serves as a public reference for the Call for Speakers process.
-
----
-
-## Submit Your Talk
-
-All session submissions are managed through **Sessionize**:
-
-**https://sessionize.com/kcd-texas-2026**
-
-- Maximum of **2 submissions per speaker**
-- Speakers may submit as individuals or with co-speakers
+**KCD Texas 2026** was a community-driven, CNCF-supported event that took place on **Friday, May 15, 2026** at the **TCEA Conference Center in Austin, Texas**. This repo is preserved as a public reference for the Call for Speakers process.
 
 ---
 
@@ -35,10 +24,10 @@ All session submissions are managed through **Sessionize**:
 
 ## Event Details
 
-- **Date:** Friday, May 15, 2026
+- **Date:** Friday, May 15, 2026 *(completed)*
 - **Venue:** TCEA Conference Center, Austin, Texas, United States
 - **Organized by:** Volunteers of the Cloud Native Computing Foundation (CNCF)
-- **Website:** https://texaskcd.com
+- **Website:** https://kcdtexas.org
 
 ---
 
@@ -75,7 +64,7 @@ First-time presenters and experienced speakers alike are welcome.
 
 ## Submission Form Fields
 
-When submitting via Sessionize, you will be asked for:
+Speakers who submitted via Sessionize were asked for:
 
 - **Session Title**
 - **Description**
@@ -92,23 +81,19 @@ When submitting via Sessionize, you will be asked for:
 
 ## Community Expectations
 
-KCD Texas is committed to inclusivity and representation. Before submitting, please review:
+KCD Texas is committed to inclusivity and representation. Speakers were asked to review:
 
 - [The Linux Foundation's Inclusive Speaker Orientation](https://training.linuxfoundation.org/inclusive-speaker-orientation/)
 - [Inclusive Language Guidelines](https://inclusivenaming.org/)
 - [CNCF Code of Conduct](https://github.com/cncf/foundation/blob/main/code-of-conduct.md)
 
-By submitting, you agree to follow the CNCF Code of Conduct and help maintain a safe, welcoming space for everyone.
-
-> **Note:** KCD Texas is unable to sponsor visas or travel.
-
 ---
 
 ## Questions?
 
-Reach out to the organizers at any time:
+For general inquiries about KCD Texas, reach out to the organizers:
 
-**organizers-texas@kubernetescommunitydays.org**
+**[info@cloudnativetexas.com](mailto:info@cloudnativetexas.com)**
 
 ---
 
@@ -116,7 +101,7 @@ Reach out to the organizers at any time:
 
 Kubernetes Community Days (KCD) Texas is a community-driven event focused on cloud-native technologies, with a particular emphasis on Kubernetes and related tools within the CNCF ecosystem. It is where big Texas ideas meet the Kubernetes ecosystem.
 
-- Website: https://texaskcd.com
+- Website: https://kcdtexas.org
 - X/Twitter: [@KCDTexas](https://twitter.com/KCDTexas)
 - YouTube: [@kcdtexas](https://youtube.com/@kcdtexas)
 - LinkedIn: [company/kcd-texas](https://linkedin.com/company/kcd-texas)
